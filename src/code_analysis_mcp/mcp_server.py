@@ -1747,8 +1747,8 @@ async def remove_codebase_dependency(
         }
 
 
-# --- Run the server ---
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     logger.info("Attempting to start the MCP server with mcp.run()...")
     try:
         logger.info("Calling mcp.run()...")
@@ -1764,3 +1764,8 @@ if __name__ == "__main__":
         )
     except Exception as main_e:
         logger.exception(f"Error during mcp.run(): {main_e}")
+
+
+# --- Run the server ---
+if __name__ == "__main__":
+    main()

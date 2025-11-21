@@ -1,0 +1,6 @@
+[2024-11-21T16:00:00.000Z] [INFO] ✅ 获取项目信息: 项目名称=CodebaseMCP, 仓库地址=https://github.com/shervinemp/CodebaseMCP
+[2024-11-21T16:00:30.000Z] [INFO] ✅ 阅读代码: 项目类型=Python, 入口点=src/code_analysis_mcp/mcp_server.py, 需要创建pyproject.toml
+[2024-11-21T16:01:00.000Z] [INFO] ✅ 修改配置文件: 创建pyproject.toml, name=iflow-mcp_codebasemcp, 入口点=codebasemcp
+[2024-11-21T16:01:30.000Z] [INFO] ✅ 修复问题: 添加main函数支持脚本入口点
+[2024-11-21T16:02:00.000Z] [INFO] ✅ 构建项目: uv build成功, 生成dist/iflow_mcp_codebasemcp-0.1.0-py3-none-any.whl
+[2024-11-21T16:02:30.000Z] [ERROR] 本地测试: MCP服务器启动成功但未响应initialize请求，可能需要Weaviate数据库运行
